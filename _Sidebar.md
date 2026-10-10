@@ -1,0 +1,15 @@
+**Horadric Loot Box**
+
+- [[Home]]
+- [[Installation]]
+- [[Getting Started]]
+- [[Muling and Vaults]]
+- [[Holy Grail]]
+- [[Character Screen]]
+- [[Offline Trading]]
+- [[Web Version]]
+- [[Settings]]
+- [[Saving and Backups]]
+- [[Shortcuts]]
+- [[FAQ and Troubleshooting]]
+- [[Credits]]
