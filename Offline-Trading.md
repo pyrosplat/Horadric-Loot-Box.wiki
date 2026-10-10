@@ -4,6 +4,8 @@ Trade in single player for items listed on [Traderie](https://traderie.com/diabl
 
 ![Trade](https://raw.githubusercontent.com/pyrosplat/Horadric-Loot-Box/main/docs/screenshots/trade.png)
 
+**Video walkthrough:** [Offline trading on YouTube](https://www.youtube.com/watch?v=K2WiSztsOaw)
+
 ## Turn it on
 
 **Settings → Trade**, then tick the box. Then click **Trade** to open the Trade panel.
